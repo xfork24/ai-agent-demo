@@ -1,0 +1,19 @@
+- [x] Planning & Design <!-- id: 0 -->
+    - [x] Create implementation plan <!-- id: 1 -->
+    - [x] Review updated plan with user <!-- id: 2 -->
+- [x] Backend Shared Infrastructure <!-- id: 3 -->
+    - [x] Project Setup & LLM Client (GLM-4/DeepSeek) <!-- id: 4 -->
+    - [x] Implement Vector DB (ChromaDB) & Memory Manager <!-- id: 5 -->
+    - [x] Implement Shared Tools (Search, Calculator) <!-- id: 6 -->
+- [x] Agent Implementation A: Manual ReAct <!-- id: 7 -->
+    - [x] Implement Manual Loop Logic <!-- id: 8 -->
+    - [x] Verify Manual Agent <!-- id: 9 -->
+- [x] Agent Implementation B: LangGraph <!-- id: 10 -->
+    - [x] Define State Graph & Nodes <!-- id: 11 -->
+    - [x] Verify LangGraph Agent <!-- id: 12 -->
+- [x] API & Frontend Integration <!-- id: 13 -->
+    - [x] Create API Endpoints (Selectable Agent Backend) <!-- id: 14 -->
+    - [x] Svelte App Setup + Chat Interface <!-- id: 15 -->
+    - [x] Add "Agent Selector" to UI <!-- id: 16 -->
+- [x] Documentation & Verification <!-- id: 17 -->
+    - [x] Comparative Testing & Documentation <!-- id: 18 -->
